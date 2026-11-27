@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adriko’s Graduation Invite</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf7ee;--card:#fff;--ink:#0b1a3a;--mut:#53607d;--gold:#c8962b;--navy:#0b1a3a;--line:#e6dcc4;--wa:#1faa59;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070f24;--card:#0f1d42;--ink:#f6efe0;--mut:#aab4cf;--gold:#e3b24a;--line:#22335f}}
+:root[data-theme="dark"]{--bg:#070f24;--card:#0f1d42;--ink:#f6efe0;--mut:#aab4cf;--gold:#e3b24a;--line:#22335f}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;line-height:1.5;overflow-x:hidden}
+h1,h2{font-family:Fraunces,Georgia,serif;margin:0}
+.wrap{max-width:640px;margin:0 auto;padding:20px 18px 60px}
+.hero{text-align:center;padding:34px 0 10px}
+.cap{font-size:64px;display:inline-block;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-6deg)}}
+.tag{display:inline-block;background:var(--navy);color:#f6efe0;border:1px solid var(--gold);border-radius:99px;padding:4px 14px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(32px,8vw,48px);line-height:1.1;margin:14px 0 8px;font-weight:800}
+h1 span{color:var(--gold)}
+.sub{color:var(--mut);max-width:460px;margin:0 auto}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:18px auto 0;display:inline-block;font-size:13px;color:var(--mut);text-align:left}
+.code b{color:var(--gold)}
+.snd{font-size:13px;color:var(--gold);font-weight:600;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 20px;margin-top:22px;box-shadow:0 10px 30px rgba(11,26,58,.08);position:relative;min-height:310px;overflow:hidden}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:6px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),#f0cf80);transition:width .4s}
+.step{font-size:12px;color:var(--mut);margin-bottom:14px}
+.q{font-size:22px;font-weight:800;font-family:Fraunces,Georgia,serif;margin-bottom:6px}
+.hint{color:var(--mut);font-size:14px;margin-bottom:22px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center;min-height:56px}
+button,.wa{font:inherit;font-weight:700;border:0;border-radius:12px;padding:13px 20px;cursor:pointer;transition:transform .15s}
+.yes{background:var(--gold);color:#1a1200}
+.yes:active,.wa:active{transform:scale(.96)}
+.no{background:transparent;color:var(--mut);border:1px dashed var(--mut);transition:transform .25s}
+.react{margin-top:16px;min-height:44px;font-size:15px;color:var(--gold);font-weight:600}
+label{display:block;font-size:13px;color:var(--mut);margin:14px 0 6px}
+input,select{width:100%;font:inherit;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.wa{display:inline-block;background:var(--wa);color:#fff;text-decoration:none;text-align:center;width:100%;margin-top:16px;font-size:17px}
+.fine{font-size:12px;color:var(--mut);margin-top:10px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.info div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.info small{display:block;color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.info b{font-size:15px}
+.info .full{grid-column:1/-1}
+.cd{display:flex;gap:8px;justify-content:center;margin-top:22px}
+.cd div{background:var(--navy);color:#f6efe0;border-radius:14px;padding:10px 0;width:74px;text-align:center}
+.cd b{display:block;font-size:26px;font-family:Fraunces,Georgia,serif;color:#e3b24a}
+.cd small{font-size:11px;opacity:.8}
+footer{text-align:center;color:var(--mut);font-size:12px;margin-top:34px}
+.conf{position:fixed;top:-30px;font-size:24px;pointer-events:none;animation:fall linear forwards;z-index:9}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:.9}}
+#mute{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:12px;z-index:20;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:8px 12px;font-size:16px}
+.bl{position:fixed;bottom:-110px;width:54px;height:68px;border-radius:50% 50% 48% 48%;z-index:15;pointer-events:none;animation:up var(--d) cubic-bezier(.3,.6,.5,1) var(--w) forwards;opacity:0}
+.bl::before{content:"";position:absolute;left:12px;top:10px;width:10px;height:16px;border-radius:50%;background:rgba(255,255,255,.55);transform:rotate(20deg)}
+.bl::after{content:"";position:absolute;left:50%;bottom:-26px;width:1px;height:26px;background:rgba(128,128,128,.7)}
+@keyframes up{0%{opacity:1}100%{opacity:1;transform:translateY(var(--y))}}
+.pt{position:fixed;width:9px;height:9px;border-radius:50%;z-index:16;pointer-events:none;animation:burst .7s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
+.boom{position:fixed;left:50%;top:38%;transform:translate(-50%,-50%);font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(34px,10vw,64px);color:var(--gold);z-index:17;pointer-events:none;text-shadow:0 3px 0 var(--navy);animation:bm 1.8s ease-out forwards;text-align:center}
+@keyframes bm{0%{transform:translate(-50%,-50%) scale(.2);opacity:0}25%{transform:translate(-50%,-50%) scale(1.15);opacity:1}100%{transform:translate(-50%,-90%) scale(1);opacity:0}}
+</style>
+</head>
+<body>
+<button id="mute" aria-label="Toggle sound">🔊</button>
+<div class="wrap">
+  <div class="hero">
+    <div class="cap">🎓</div><br>
+    <span class="tag">Era92 Elevate · Class of 2026</span>
+    <h1>I’m officially a <span>Web Developer</span> 🥳</h1>
+    <p class="sub">After many bugs, countless coffees and one thousand “why is it not centering?”, I’m graduating. You’re invited, but first, a few <i>very serious</i> terms and conditions.</p>
+    <div class="code">&lt;invite <b>status</b>="pending" <b>guest</b>="<span id="gn">you</span>" /&gt;</div>
+    <div class="snd">🔊 Turn your sound ON for the full experience</div>
+  </div>
+
+  <div class="card" id="card"></div>
+  <div class="cd" id="cd"></div>
+
+  <div class="info">
+    <div><small>Date</small><b>Sat, 12 Dec 2026</b></div>
+    <div><small>Starts</small><b>8:00 AM sharp</b></div>
+    <div class="full"><small>Venue</small><b>Era92 Hub, Lungujja, Kalema Road</b></div>
+    <div class="full"><small>RSVP</small><b>0727243131 (WhatsApp)</b></div>
+  </div>
+  <footer>Built with HTML, CSS, JavaScript and a lot of faith 🙏<br>© Adriko Ceasar · Web Designer &amp; Developer</footer>
+</div>
+
+<script>
+(function(){
+var PHONE="256727243131";
+/* ---------- sound engine (no files, all synthesized) ---------- */
+var AC=window.AudioContext||window.webkitAudioContext,ctx=null,on=true;
+function A(){try{if(!ctx)ctx=new AC();if(ctx.state==="suspended")ctx.resume()}catch(e){}return ctx}
+function tone(f,t,d,type,v,to){var c=A();if(!c||!on)return;var o=c.createOscillator(),g=c.createGain(),s=c.currentTime+t;
+o.type=type||"sine";o.frequency.setValueAtTime(f,s);if(to)o.frequency.exponentialRampToValueAtTime(to,s+d);
+g.gain.setValueAtTime(0.0001,s);g.gain.exponentialRampToValueAtTime(v||.2,s+.02);g.gain.exponentialRampToValueAtTime(.0001,s+d);
+o.connect(g);g.connect(c.destination);o.start(s);o.stop(s+d+.05)}
+function noise(t,d,v,fr){var c=A();if(!c||!on)return;var n=Math.floor(c.sampleRate*d),b=c.createBuffer(1,n,c.sampleRate),a=b.getChannelData(0);
+for(var i=0;i<n;i++)a[i]=(Math.random()*2-1)*Math.pow(1-i/n,2);
+var s=c.createBufferSource(),f=c.createBiquadFilter(),g=c.createGain();s.buffer=b;f.type="bandpass";f.frequency.value=fr||1500;
+g.gain.value=v||.3;s.connect(f);f.connect(g);g.connect(c.destination);s.start(c.currentTime+t)}
+var S={
+ding:function(){tone(880,0,.25,"sine",.25);tone(1320,.12,.4,"sine",.22)},
+horn:function(){for(var i=0;i<3;i++){tone(466,i*.18,.15,"sawtooth",.15);tone(587,i*.18,.15,"sawtooth",.12)}tone(466,.6,.5,"sawtooth",.18);tone(587,.6,.5,"sawtooth",.14)},
+tada:function(){[523,659,784].forEach(function(f,i){tone(f,i*.1,.18,"triangle",.22)});[523,659,784,1047].forEach(function(f){tone(f,.35,.8,"triangle",.14)})},
+boing:function(){tone(180,0,.45,"sine",.3,700);tone(700,.4,.3,"sine",.2,250)},
+whistle:function(){tone(500,0,.5,"sine",.25,1900);tone(1900,.5,.15,"sine",.2,1700)},
+drum:function(){for(var i=0;i<6;i++){noise(i*.07,.12,.3,200)}tone(120,.45,.2,"sine",.4,60);noise(.45,.6,.25,6000)},
+cash:function(){tone(1568,0,.12,"triangle",.2);tone(2093,.1,.35,"triangle",.2);noise(0,.05,.15,5000)},
+clap:function(){for(var i=0;i<14;i++)noise(i*.06+Math.random()*.03,.08,.25,1800+Math.random()*1500)},
+sad:function(){tone(392,0,.28,"sawtooth",.18,370);tone(370,.3,.28,"sawtooth",.18,350);tone(349,.6,.28,"sawtooth",.18,330);tone(311,.9,.7,"sawtooth",.2,220)},
+pop:function(){noise(0,.09,.5,900);tone(300,0,.06,"square",.12,80)},
+fan:function(){[523,659,784,1047,1319].forEach(function(f,i){tone(f,i*.12,.3,"triangle",.22)});[523,784,1047,1568].forEach(function(f){tone(f,.7,1.2,"triangle",.14)})}
+};
+function play(n){if(S[n])S[n]()}
+var mb=document.getElementById("mute");
+mb.onclick=function(){on=!on;mb.textContent=on?"🔊":"🔇";if(on){A();play("ding")}};
+
+/* ---------- questions ---------- */
+var Q=[
+{t:"Do you agree that Adriko is now officially a certified genius? ",h:"Take your time. You have exactly 3 seconds.",y:"Yes, a legend!",n:"Hmm, not sure",s:"tada",ok:"Correct! Your IQ just went up by 10 points. 📈",r:["Wrong button, my friend 😏","The button ran away. Even IT knows I’m a genius.","Error 404: Disagreement not found."]},
+{t:"8:00 AM means 8:00 AM. Not “I’m near Wandegeya” while still in bed. Will you come early? ",h:"Boda boda drivers also have to hear about this.",y:"I’ll be there early!",n:"Define “early”",s:"horn",ok:"📯 Punctuality unlocked! Your mother would be proud.",r:["“On the way” is not a location. 😂","Even my code compiles faster than that excuse.","The program starts at 8. The cake does not wait."]},
+{t:"Will you clap like Man U just scored, even if you don’t understand a single line of my code? ",h:"“It looks like magic” is an acceptable response.",y:"Clapping professionally",n:"I’ll just nod",s:"clap",ok:"👏👏👏 Applause training: passed with distinction.",r:["Nodding is not supported in this version.","Please upgrade your enthusiasm to v2.0.","Your hands called. They said yes."]},
+{t:"Do you promise NOT to ask me to fix your phone, printer or WiFi that day? ",h:"Web developer ≠ IT department. Kindly understand.",y:"I promise ",n:"But my WiFi…",s:"whistle",ok:"Phew! 😮‍💨 My brain is now safe.",r:["I design websites. I do not do miracles.","Restart it. That’s my whole professional advice.","Not today, Satan. Not today."]},
+{t:"Will you avoid saying “since we’re friends, build me a website for free”? ",h:"Friendship is a beautiful thing, but it is not a payment method.",y:"I’ll pay (with a discount please)",n:"But we’re friends…",s:"cash",ok:"💰 Cha-ching! Invoice will be sent after dessert.",r:["Friends, yes. Free hosting, no. 😂","Even Google charges me for domain renewals.","Nice try. The invoice is already loading…"]},
+{t:"Do you agree to bring a big appetite and zero shame at the food table? ",h:"Leaving with an empty plate is an insult to the caterer.",y:"I’m coming hungry!",n:"I’m on a diet",s:"boing",ok:"🍗 Boing! Your stomach has been successfully booked.",r:["A diet at a graduation? That’s illegal.","Diets start on Monday. This is Saturday.","The food said it misses you already."]},
+{t:"Will you take at least 50 photos of me and make me look like a CEO? ",h:"Good angles only. Bad angles will be deleted from history.",y:"Camera ready!",n:"I only have 2% battery",s:"drum",ok:"📸 Drum roll… Photographer of the year goes to YOU!",r:["Go charge it. Now. We’ll wait. 🔌","Power bank exists. Use it.","Even my laptop at 1% still tries harder."]},
+{t:"Last one: will you say “Wow, you really built this?!” at least three times? ",h:"Acting skills will be graded by me personally.",y:"Wow! Wow! Wow!",n:"Maybe twice",s:"ding",ok:"✨ Oscar-level performance already!",r:["Two wows is a runtime error.","Three. THREE wows. Not negotiable.","Fine, I’ll round it up for you."]}
+];
+var i=0,tries=0,busy=false,card=document.getElementById("card");
+var g=new URLSearchParams(location.search).get("guest");
+if(g){document.getElementById("gn").textContent=g.slice(0,30)}
+function bar(p){return '<div class="bar"><i style="width:'+p+'%"></i></div>'}
+function show(){
+  busy=false;
+  if(i>=Q.length){return form()}
+  var q=Q[i];tries=0;
+  card.innerHTML=bar(i/Q.length*100)+'<div class="step">Term '+(i+1)+' of '+Q.length+'</div><div class="q">'+q.t+'</div><div class="hint">'+q.h+'</div><div class="btns"><button class="yes" id="y">'+q.y+'</button><button class="no" id="n">'+q.n+'</button></div><div class="react" id="re"></div>';
+  var y=document.getElementById("y"),n=document.getElementById("n");
+  y.onclick=function(){
+    if(busy)return;busy=true;A();play(q.s);
+    document.getElementById("re").textContent=q.ok;
+    n.style.display="none";
+    setTimeout(function(){i++;show()},1500);
+  };
+  function dodge(e){
+    if(busy)return;
+    if(e&&e.preventDefault)e.preventDefault();
+    var re=document.getElementById("re");
+    re.textContent=q.r[Math.min(tries,q.r.length-1)];
+    play(tries%2?"boing":"sad");
+    tries++;
+    if(tries>=3){n.style.display="none";y.textContent="Okay fine, YES 😅";y.style.transform="scale(1.08)";return}
+    var dx=(Math.random()-.5)*160,dy=(Math.random()-.5)*50;
+    n.style.transform="translate("+dx+"px,"+dy+"px) rotate("+(Math.random()*20-10)+"deg)";
+  }
+  n.onmouseenter=dodge;n.onclick=dodge;
+}
+function form(){
+  card.innerHTML=bar(100)+'<div class="step">Final step</div><div class="q">You accepted all terms 🎉</div><div class="hint">Now make it official. Your name goes straight to my WhatsApp.</div><label for="nm">Your name</label><input id="nm" placeholder="e.g. Mukasa Brian" maxlength="40" value="'+(g?g.replace(/[<>"&]/g,"").slice(0,30):"")+'"><label for="gs">Coming with</label><select id="gs"><option value="0">Just me</option><option value="1">Me + 1 guest</option><option value="2">Me + 2 guests</option><option value="3">Me + 3 guests</option></select><button class="yes" id="go" style="width:100%;margin-top:18px;font-size:17px">✅ Confirm my attendance</button><div class="react" id="re"></div>';
+  document.getElementById("go").onclick=function(){
+    A();
+    var nm=document.getElementById("nm").value.trim();
+    if(!nm){play("boing");document.getElementById("re").textContent="Even ghosts leave a name. Type yours 👻";return}
+    var gs=document.getElementById("gs").value;
+    var who=gs==="0"?"alone":"with "+gs+" guest"+(gs>1?"s":"");
+    var msg="Hello Adriko 🎓 It’s "+nm+". I’ve agreed to ALL your terms and conditions and I CONFIRM I will attend your graduation on Sat 12 Dec 2026 at Era92 Hub, Lungujja, Kalema Road, 8:00 AM sharp. I’m coming "+who+". Congratulations, Web Developer! 🥳";
+    var url="https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg);
+    card.innerHTML=bar(100)+'<div class="step">Almost done</div><div class="q">Thank you, '+nm.replace(/[<>&"]/g,"")+'! 🥳</div><div class="hint">One last tap: send the message to my WhatsApp so your seat is really reserved.</div><a class="wa" href="'+url+'" target="_blank" rel="noopener">📲 Send confirmation on WhatsApp</a><div class="fine">If you don’t send it, I’ll assume you ran away like that “No” button. 😄</div>';
+    finale();
+  };
+}
+/* ---------- balloon blast ---------- */
+var COL=["#e63946","#f4a300","#2a9d8f","#3a86ff","#c8962b","#ff4d9d","#7b2ff7","#1faa59"];
+function popBalloon(el,c){
+  var r=el.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+  play("pop");el.remove();
+  for(var k=0;k<10;k++){
+    var p=document.createElement("span"),a=Math.PI*2*k/10,d=40+Math.random()*50;
+    p.className="pt";p.style.left=cx+"px";p.style.top=cy+"px";p.style.background=c;
+    p.style.setProperty("--dx",Math.cos(a)*d+"px");p.style.setProperty("--dy",Math.sin(a)*d+"px");
+    document.body.appendChild(p);setTimeout(function(x){return function(){x.remove()}}(p),800);
+  }
+}
+function finale(){
+  play("drum");
+  setTimeout(function(){play("fan")},650);
+  var b=document.createElement("div");b.className="boom";b.textContent="🎈 BOOM! You’re IN! 🎈";document.body.appendChild(b);
+  setTimeout(function(){b.remove()},1900);
+  for(var k=0;k<34;k++){(function(k){
+    var el=document.createElement("div"),c=COL[k%COL.length],d=1.3+Math.random()*1.7,w=Math.random()*1.1;
+    el.className="bl";el.style.background=c;el.style.left=(3+Math.random()*88)+"vw";
+    el.style.setProperty("--d",d+"s");el.style.setProperty("--w",w+"s");el.style.setProperty("--y",-(35+Math.random()*55)+"vh");
+    document.body.appendChild(el);
+    setTimeout(function(){popBalloon(el,c)},(w+d)*1000);
+  })(k)}
+  var E=["🎉","🎓","✨","🥳","🎊","⭐"];
+  for(var j=0;j<36;j++){(function(j){setTimeout(function(){
+    var s=document.createElement("span");s.className="conf";s.textContent=E[j%E.length];
+    s.style.left=Math.random()*100+"vw";s.style.animationDuration=(2.5+Math.random()*2.5)+"s";
+    document.body.appendChild(s);setTimeout(function(){s.remove()},5500);
+  },2200+j*70)})(j)}
+}
+function tick(){
+  var t=Date.UTC(2026,11,12,5,0,0)-Date.now(),el=document.getElementById("cd");
+  if(t<=0){el.innerHTML='<b style="font-size:20px">It’s graduation day! 🎓</b>';return}
+  var d=Math.floor(t/864e5),h=Math.floor(t%864e5/36e5),m=Math.floor(t%36e5/6e4),s=Math.floor(t%6e4/1e3);
+  el.innerHTML=[[d,"days"],[h,"hrs"],[m,"min"],[s,"sec"]].map(function(x){return '<div><b>'+x[0]+'</b><small>'+x[1]+'</small></div>'}).join("");
+}
+tick();setInterval(tick,1000);show();
+})();
+</script>
+</body>
+</html>
